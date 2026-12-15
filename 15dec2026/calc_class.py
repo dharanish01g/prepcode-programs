@@ -10,5 +10,9 @@ class Calc:
         print(f"multiplication:{self.a * self.b}")
     def division(self):
         print(f"division{self.a / self.b}")
-s1    
+s1 = Calc(20,10)
+s1.addition()
+s1.substraction()
+s1.multiplication()
+s1.division()
     
