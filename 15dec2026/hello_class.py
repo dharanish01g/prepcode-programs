@@ -6,4 +6,5 @@ class Student:
         print(f"Hello, {self.name}")
 
 s1 = Student("Dharani")
-s1.greet()
+s2 = Student("Gowtham")
+s2.greet()
